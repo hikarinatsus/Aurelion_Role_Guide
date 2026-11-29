@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="予想の作成・締切・結果確定・中止のコマンドは、権限のあるユーザーのみ使用できます。予想への参加にこの権限は不要です。">
+<title>予想の主催ガイド | Aurelion role</title>
+<link rel="stylesheet" href="assets/guide.css">
+<script src="assets/guide.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="site-header"><div class="header-inner">
+  <a class="wordmark" href="index.html"><span aria-hidden="true">✦</span><span>Aurelion role<small>ユーザーガイド</small></span></a>
+  <nav class="header-links" aria-label="主要ページ"><a href="commands.html">コマンド</a><a href="faq.html">FAQ</a></nav>
+</div></header>
+<div class="layout">
+  <nav class="sidebar" aria-label="ガイド一覧"><div class="nav-group">
+  <p>はじめに</p>
+  <a href="index.html">ホーム</a><a href="earn.html">ポイントの貯め方</a><a href="custom.html">カスタム主催ガイド</a>
+</div><div class="nav-group">
+  <p>ポイントを使う・比べる</p>
+  <a href="transfer.html">ポイント譲渡</a><a href="shop.html">ポイントショップ</a><a href="ranking.html">ランキング</a><a href="prediction.html">予想機能</a><a href="prediction-host.html" aria-current="page">予想の主催ガイド</a>
+</div><div class="nav-group">
+  <p>リファレンス</p>
+  <a href="commands.html">コマンド一覧</a><a href="updates.html">アップデート履歴</a><a href="rules.html">利用ルール・注意事項</a><a href="faq.html">よくある質問</a>
+</div></nav>
+  <details class="mobile-menu"><summary>ガイド一覧</summary><nav aria-label="ガイド一覧"><div class="nav-group">
+  <p>はじめに</p>
+  <a href="index.html">ホーム</a><a href="earn.html">ポイントの貯め方</a><a href="custom.html">カスタム主催ガイド</a>
+</div><div class="nav-group">
+  <p>ポイントを使う・比べる</p>
+  <a href="transfer.html">ポイント譲渡</a><a href="shop.html">ポイントショップ</a><a href="ranking.html">ランキング</a><a href="prediction.html">予想機能</a><a href="prediction-host.html" aria-current="page">予想の主催ガイド</a>
+</div><div class="nav-group">
+  <p>リファレンス</p>
+  <a href="commands.html">コマンド一覧</a><a href="updates.html">アップデート履歴</a><a href="rules.html">利用ルール・注意事項</a><a href="faq.html">よくある質問</a>
+</div></nav></details>
+  <main id="main">
+    <header class="article-header"><div class="crumb"><a href="index.html">ホーム</a> <span aria-hidden="true">/</span> 予想の主催ガイド</div>
+        <h1>予想の主催ガイド</h1><p class="lead">予想の作成・締切・結果確定・中止のコマンドは、権限のあるユーザーのみ使用できます。予想への参加にこの権限は不要です。</p></header>
+        <nav class="toc" aria-label="このページの目次"><strong>このページ</strong><a href="#start">予想を作る</a><a href="#close">受付を締め切る</a><a href="#result">勝者を確定する</a><a href="#cancel">中止する</a><a href="#notes">注意事項</a></nav>
+    <section class="guide-section" id="start"><h2>予想を作る</h2><div class="command"><div class="command-line"><code>/prediction create title:今日のカスタム option1:ブルー option2:レッド</code><button class="copy" type="button" title="コマンドをコピー" aria-label="/prediction create title:今日のカスタム option1:ブルー option2:レッド をコピー"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>コピー</span></button></div><p>title にお題、option1 と option2 に選択肢を入力します。3択なら option3 も指定します。</p></div><p>受付時間は duration_minutes で分単位で指定できます。省略すると通常5分です。</p></section><section class="guide-section" id="close"><h2>受付を締め切る</h2><p>受付時間が過ぎると新しく参加できなくなります。早く締め切る場合は、元の投稿に表示される予想IDを使います。</p><div class="command"><div class="command-line"><code>/prediction close prediction_id:12</code><button class="copy" type="button" title="コマンドをコピー" aria-label="/prediction close prediction_id:12 をコピー"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>コピー</span></button></div><p>12 は実際の予想IDに置き換えてください。</p></div></section><section class="guide-section" id="result"><h2>勝者を確定する</h2><p>手動で締め切ったあとの返答に勝者ボタンが表示されたら、試合結果を確認してから押します。ボタンが手元にない場合はコマンドで確定できます。</p><div class="command"><div class="command-line"><code>/prediction result prediction_id:12 result:option1</code><button class="copy" type="button" title="コマンドをコピー" aria-label="/prediction result prediction_id:12 result:option1 をコピー"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>コピー</span></button></div><p>12 は予想ID、option1 は最初に登録した選択肢が勝った場合の例です。確定すると配当され、結果は元の投稿に表示されます。</p></div></section><section class="guide-section" id="cancel"><h2>中止する</h2><div class="command"><div class="command-line"><code>/prediction cancel prediction_id:12</code><button class="copy" type="button" title="コマンドをコピー" aria-label="/prediction cancel prediction_id:12 をコピー"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>コピー</span></button></div><p>試合が流れた場合などに使います。「中止して返却」ボタンが表示されていれば、そちらからも中止できます。参加者全員に投入分が返ります。</p></div></section><section class="guide-section" id="notes"><h2>注意事項</h2><p>結果を確定すると中止してやり直すことはできません。確定する前に投稿と勝った選択肢を確認してください。勝ち側に参加者がいなかった場合は全員に投入分が返ります。</p></section>
+    <nav class="pager" aria-label="前後のガイド"><a href="prediction.html"><span>前のガイド</span>予想機能</a>
+      <a href="commands.html"><span>次のガイド</span>コマンド一覧</a></nav>
+    <footer>Aurelion role <span aria-hidden="true">·</span> 参加者向けガイド</footer>
+  </main>
+</div>
+<p class="sr-only" id="copy-status" role="status"></p>
+</body>
+</html>
